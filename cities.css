@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #101014;
+  margin: 0;
+}
+
+.cities-page {
+  color: #e3e7ed;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #101014;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.page-content {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.first {
+  display: flex;
+}
+
+.nav-bar {
+  background-color: #21252a;
+  width: 95px;
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  align-items: center;
+}
+
+#logo {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  color: white;
+  opacity: 50%;
+}
+
+.list[data-href] {
+  cursor: pointer;
+}
+
+.list.active {
+  color: #94e1ed;
+  opacity: 100%;
+}
+
+.menu-name {
+  font-size: 14px;
+}
+
+.icons {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon1 {
+  width: 18px;
+  height: 18px;
+}
+
+.nav-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.Last {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.searchbar {
+  width: calc(100% - 424px);
+}
+
+#cityInput {
+  width: 100%;
+  height: 40px;
+  padding: 16px;
+  background-color: rgba(33, 37, 42, 0.5);
+  border: none;
+  border-radius: 6px;
+  color: white;
+}
+
+#cityInput::placeholder {
+  font-size: 14px;
+  color: white;
+  opacity: 0.5;
+}
+
+.top-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.notification,
+.profile {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.noticon {
+  width: 22px;
+  height: 22px;
+}
+.proficon {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cities-map-row {
+  flex: 1;
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  min-height: 0;
+}
+
+.cities,
+.map-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.city-header {
+  padding: 0 4px;
+}
+
+.recent-search {
+  font-size: 16px;
+}
+
+.city-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.city-info {
+  background-color: rgba(33, 37, 42, 0.5);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.city {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.city-name:first-child {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.city-name:last-child {
+  font-size: 15px;
+  opacity: 70%;
+}
+
+.state {
+  font-size: 15px;
+  opacity: 70%;
+}
+
+.weather-info {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.temp {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+}
+
+.icon2 {
+  width: 35px;
+  height: 35px;
+}
+
+#map {
+  flex: 1;
+  min-height: 400px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(33, 37, 42, 0.5);
+}
+
+.leaflet-container {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(33, 37, 42, 0.5);
+}
+
+.leaflet-bar a {
+  background-color: #21252a;
+  color: #e3e7ed;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.leaflet-bar a:hover {
+  background-color: #2d3238;
+}
+
+.leaflet-control-attribution {
+  background-color: rgba(16, 16, 20, 0.8) !important;
+  color: #9aa0a6;
+}
+
+.leaflet-control-attribution a {
+  color: #94e1ed;
+}
+
+.leaflet-tooltip.city-tip {
+  background-color: #21252a;
+  color: #94e1ed;
+  border: 1px solid rgba(148, 225, 237, 0.4);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: none;
+}
+
+.leaflet-tooltip-top.city-tip::before {
+  border-top-color: #21252a;
+}
