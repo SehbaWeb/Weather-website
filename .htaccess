@@ -1,0 +1,9 @@
+# Prevent direct browser access to private configuration files.
+
+<FilesMatch "^(api-config)\.php$">
+Require all denied
+</FilesMatch>
+
+# Prevent visitors from viewing a directory listing.
+
+Options -Indexes
