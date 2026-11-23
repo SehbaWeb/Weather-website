@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cities page</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="cities.css">
+</head>
+
+<body>
+
+    <div class="cities-page">
+        <div class="page-content">
+
+
+            <div class="first">
+                <div class="nav-bar">
+
+                    <div id="weatherlogo">
+                        <img id="logo" src="image/logo.svg" alt="logo">
+                    </div>
+
+                    <div class="menu">
+
+                        <div class="list" data-href="dashboard.html">
+                            <div class="icons">
+                                <img class="icon1" src="image/weather.svg" alt="weather">
+                            </div>
+                            <div class="menu-name">Weather</div>
+                        </div>
+
+                        <div class="list" data-href="cities.html">
+                            <div class="icons">
+                                <img class="icon1" src="image/cities.svg" alt="cities">
+                            </div>
+                            <div class="menu-name">Cities</div>
+                        </div>
+
+                        <div class="list">
+                            <div class="icons">
+                                <img class="icon1" src="image/map.svg" alt="map">
+                            </div>
+                            <div class="menu-name">Map</div>
+                        </div>
+
+                        <div class="list">
+                            <div class="icons">
+                                <img class="icon1" src="image/settings.svg" alt="setting">
+                            </div>
+                            <div class="menu-name">Setting</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="Last">
+
+                <div class="search-bar">
+                    <div class="searchbar">
+                        <input type="text" id="cityInput" placeholder="Search for cities">
+                    </div>
+
+                    <div class="top-actions">
+                        <div class="notification">
+                            <img class="noticon" src="image/notification.svg" alt="Notifications">
+                        </div>
+                        <div class="profile">
+                            <img class="proficon" src="image/profile.png" alt="Profile">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cities-map-row">
+
+                    <div class="cities">
+                        <div class="city-header">
+                            <div class="recent-search">Popular Cities</div>
+                        </div>
+                        <div class="city-list" id="cityList"></div>
+                    </div>
+
+                    <div class="map-box">
+                        <div class="city-header">
+                            <div class="recent-search">World Map</div>
+                        </div>
+                        <div id="map"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cities.js"></script>
+
+</body>
+
+</html>

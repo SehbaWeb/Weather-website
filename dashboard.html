@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-frame">
+
+        <div class="main-dashboard">
+            <div class="nav-bar">
+
+                <div id="weatherlogo">
+                    <img id="logo" src="image/logo.svg" alt="logo">
+                </div>
+
+                <div class="menu">
+
+                    <div class="list">
+                        <div class="list" data-href="dashboard.html">
+                            <div class="icons">
+                                <img class="icon1" src="image/weather.svg" alt="weather">
+                            </div>
+                            <div class="menu-name">Weather</div>
+                        </div>
+                    </div>
+
+                    <div class="list">
+                        <div class="list" data-href="cities.html">
+                            <div class="icons">
+                                <img class="icon1" src="image/cities.svg" alt="cities">
+                            </div>
+                            <div class="menu-name">Cities</div>
+                        </div>
+                    </div>
+
+                    <div class="list">
+                        <div class="icons">
+                            <img class="icon1" src="image/map.svg" alt="map">
+                        </div>
+                        <div class="menu-name">Map</div>
+                    </div>
+
+                    <div class="list">
+                        <div class="icons">
+                            <img class="icon1" src="image/settings.svg" alt="settings">
+                        </div>
+                        <div class="menu-name">Setting</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="middle">
+
+                <div class="search-bar">
+                    <input type="text" id="cityInput" placeholder="Search for cities">
+                </div>
+
+
+                <div id="noResults">
+                    <h2>No results found</h2>
+                    <p>Try searching for a city.</p>
+                </div>
+
+
+
+                <div id="result">
+
+
+                    <div class="weather-top">
+
+                        <div id="cityName">Karachi</div>
+
+
+                        <div class="weather-meta">
+
+                            <div id="weatherDate">Sunday, 18 October 2026</div>
+                            <div id="weatherTime">2:59 PM</div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="weather-main">
+
+                        <div class="weather-icon">
+                            <img id="weathericon" src="image/sun color.svg" alt="Clear">
+                        </div>
+
+                        <div id="temp">36°</div>
+
+                        <div class="weather-details">
+                            <div id="weatherstate">Clear</div>
+                            <div class="feels-like">
+                                Feels Like <span id="feelsLike">38°</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="air-conditions">
+
+                    <div class="air-grid">
+
+                        <div class="air-items">
+                            <p class="air-label">Real Feel</p>
+                            <p class="air-value" id="real-feel">38°</p>
+                        </div>
+
+                        <div class="air-items">
+                            <p class="air-label">Precipitation</p>
+                            <p class="air-value" id="chances-rain">0%</p>
+                        </div>
+
+                        <div class="air-items">
+                            <p class="air-label">Humidity</p>
+                            <p class="air-value" id="Humidity">50%</p>
+                        </div>
+
+                        <div class="air-items">
+                            <p class="air-label">Air Quality</p>
+                            <p class="air-value" id="air-quality">156</p>
+                        </div>
+
+                        <div class="air-items">
+                            <p class="air-label">Wind</p>
+                            <p class="air-value" id="wind">0.2 km/h</p>
+                        </div>
+
+                        <div class="air-items">
+                            <p class="air-label">Pressure</p>
+                            <p class="air-value" id="pressure">1013 hPa</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="todays-forcast">
+
+                    <div class="forcast-header">
+                        <span>TODAY'S FORECAST</span>
+                    </div>
+
+                    <div class="forcast-items">
+
+                        <div class="forcast">
+                            <p class="label">6:00 am</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/cloudy.svg" alt="Cloudy">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="forcast">
+                            <p class="label">9:00 am</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/partially cloud color.svg" alt="Partly cloudy">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="forcast">
+                            <p class="label">12:00 pm</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/sun color.svg" alt="Sunny">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="forcast">
+                            <p class="label">3:00 pm</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/sun color.svg" alt="Sunny">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="forcast">
+                            <p class="label">6:00 pm</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/moon white.svg" alt="Night">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="forcast">
+                            <p class="label">9:00 pm</p>
+                            <div class="hourly-icons">
+                                <img class="hourly-icons-img" src="image/cloudy.svg" alt="Cloudy">
+                            </div>
+                            <div class="temp-rain">
+                                <p class="value">25°</p>
+                                <div class="rain">
+                                    <img class="rain-icon" src="image/drop.svg">
+                                    <p class="rain-perc">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="right-column">
+
+                <div class="top-actions">
+                    <div class="notification">
+                        <img class="noticon" src="image/notification.svg" alt="Notifications">
+                    </div>
+                    <div class="profile">
+                        <img class="proficon" src="image/profile.png" alt="Profile">
+                    </div>
+                </div>
+
+                <div class="forecast-7day">
+
+                    <div id="header-7day">7-DAY FORECAST</div>
+
+                    <div class="sevenday-list">
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Today</div>
+                                <div class="time">10 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/sun color.svg" alt="Sunny">
+                                </div>
+                                <div class="state-7day">Sunny</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider7"></div>
+
+                        <div class="forecast-day">
+                            <div class="date-time">
+                                <div class="day">Tuesday</div>
+                                <div class="time">11 July 2026</div>
+                            </div>
+
+                            <div class="state">
+                                <div class="icon-7day">
+                                    <img class="icon-img" src="image/cloudy.svg" alt="Cloudy">
+                                </div>
+                                <div class="state-7day">Cloudy</div>
+                            </div>
+
+                            <div class="temprain">
+                                <div class="day-temp">30°/25°</div>
+                                <div class="rains">
+                                    <img class="rain-icons" src="image/drop.svg" alt="Rain chance">
+                                    <p class="rain-per">10%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="weather.js"></script>
+
+</body>
+
+</html>
