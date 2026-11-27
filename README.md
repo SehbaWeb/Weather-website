@@ -1,8 +1,6 @@
 # Weather Dashboard
 
-This Weather website shows live weather for any city, including air conditions, today's forecast and a 5-day outlook.
-
-A second page lists popular cities with their current weather, next to an interactive world map.
+This weather website provides real-time weather updates for any city, including current conditions, air quality, hourly forecasts, and a 5-day outlook. It also features a separate page displaying popular cities with their current weather alongside an interactive world map.
 
 ## Demo
 Watch the demo video: [Click here to watch](https://github.com/user-attachments/assets/2222d65c-6d8c-4ccd-bc98-cdd5021fb193)
@@ -28,16 +26,19 @@ Watch the demo video: [Click here to watch](https://github.com/user-attachments/
 **Mapping Library:** Leaflet
 **API service:** OpenWeatherMap API
 
-## How to Run
-1. Install [XAMPP] and Start Apache in XAMPP.
-2. Copy this project folder into `C:\xampp\htdocs\`.
-3. Create a free API key at [openweathermap.org](https://openweathermap.org/api).
-4. Copy `api-config.example.php` to `api-config.php` and paste your API key into it.
-5. Open `http://localhost/Weather_dashboard/dashboard.html` in your browser.
-
 ## Technical Highlights
 - Built a PHP middleman (`weather.php`) that calls the weather API on the server, so the API key never reaches the browser.
 - Combined three API calls (current weather, forecast and air quality) into one JSON response.
 - Calculated each city's local time from its time zone offset and kept the clock updating.
 - Built an interactive world map with Leaflet, using city markers with name tooltips.
 - Kept the API key in a private config file that is excluded from Git.
+
+## How to Run
+1. Install [XAMPP](https://www.apachefriends.org) and Start Apache in XAMPP.
+2. Copy this project folder into `C:\xampp\htdocs\`.
+3. Create a free API key at [openweathermap.org](https://openweathermap.org/api).
+4. Copy `api-config.example.php` to `api-config.php` and paste your API key into it.
+5. Open `http://localhost/Weather_dashboard/dashboard.html` in your browser.
+
+## THANK YOU
+Thank you for viewing my project! Feel free to reach out if you have any questions or feedback.
