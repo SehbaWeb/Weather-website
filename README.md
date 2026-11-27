@@ -3,7 +3,7 @@
 This weather website provides real-time weather updates for any city, including current conditions, air quality, hourly forecasts, and a 5-day outlook. It also features a separate page displaying popular cities with their current weather alongside an interactive world map.
 
 ## Demo
-Watch the demo video: [Click here to watch](https://github.com/user-attachments/assets/2222d65c-6d8c-4ccd-bc98-cdd5021fb193)
+**Watch the demo video:** [Click here to watch](https://github.com/user-attachments/assets/2222d65c-6d8c-4ccd-bc98-cdd5021fb193)
 
 ## Screenshots
 ### Dashboard
@@ -23,9 +23,13 @@ Watch the demo video: [Click here to watch](https://github.com/user-attachments/
 
 ## Tech Stack
 **Frontend:** HTML5, JavaScript, jQuery
+
 **Styling:** CSS3
+
 **Backend:** PHP
+
 **Mapping Library:** Leaflet
+
 **API service:** OpenWeatherMap API
 
 ## Technical Highlights
