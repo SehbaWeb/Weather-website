@@ -5,11 +5,11 @@ This Weather website shows live weather for any city, including air conditions, 
 A second page lists popular cities with their current weather, next to an interactive world map.
 
 ## Demo
-Watch the demo video: 
+Watch the demo video: [Click here to watch](https://github.com/user-attachments/assets/2222d65c-6d8c-4ccd-bc98-cdd5021fb193)
 
 ## Screenshots
-![Dashboard](screenshots/Weather dashboard.png)
-![Cities](screenshots/Cities page.png)
+![Dashboard](screenshots/Weather-dashboard.png)
+![Cities](screenshots/Cities-page.png)
 
 ## Features
 - Search any city and see its temperature, condition and "feels like" value
