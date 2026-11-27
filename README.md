@@ -6,7 +6,9 @@ This weather website provides real-time weather updates for any city, including 
 Watch the demo video: [Click here to watch](https://github.com/user-attachments/assets/2222d65c-6d8c-4ccd-bc98-cdd5021fb193)
 
 ## Screenshots
+### Dashboard
 ![Dashboard](screenshots/Weather-dashboard.png)
+### Cities page
 ![Cities](screenshots/Cities-page.png)
 
 ## Features
