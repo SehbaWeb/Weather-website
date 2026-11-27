@@ -1,5 +1,6 @@
-# Weather Dashboard
+# Weather Website
 
+## About
 This weather website provides real-time weather updates for any city, including current conditions, air quality, hourly forecasts, and a 5-day outlook. It also features a separate page displaying popular cities with their current weather alongside an interactive world map.
 
 ## Demo
