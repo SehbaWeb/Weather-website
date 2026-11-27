@@ -8,8 +8,8 @@ A second page lists popular cities with their current weather, next to an intera
 Watch the demo video: 
 
 ## Screenshots
-![Dashboard](screenshots/01-dashboard.png)
-![Cities](screenshots/02-cities.png)
+![Dashboard](screenshots/Weather dashboard.png)
+![Cities](screenshots/Cities page.png)
 
 ## Features
 - Search any city and see its temperature, condition and "feels like" value
